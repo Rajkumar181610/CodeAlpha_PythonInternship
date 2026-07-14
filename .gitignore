@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+portfolio_reports/
+extracted_emails.txt
+.DS_Store

@@ -1,0 +1,10 @@
+Hello Team,
+
+Please reach out to us for any queries at services@codealpha.tech or
+services.codealpha@gmail.com. You can also contact the HR department at
+hr.codealpha@codealpha.tech for internship-related questions.
+
+For technical support, email support@example.com or dev-team@example.co.in.
+
+Thank you,
+CodeAlpha Team
